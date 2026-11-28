@@ -1,20 +1,13 @@
-<!---
-
-This file is used to generate your project datasheet. Please fill in the information below and delete any unused
-sections.
-
-You can also include images in this folder and reference them in the markdown. Each image must be less than
-512 kb in size, and the combined size of all images must be less than 1 MB.
--->
-
 ## How it works
 
-Explain how your project works
+Sumador de 8 bits tipo ripple carry. Suma el número A (ui_in[7:0]) con el número B (uio_in[7:0]) y entrega el resultado en uo_out[7:0]. Está hecho con 8 sumadores completos en cadena, donde el acarreo de cada uno pasa al siguiente. Es lógica combinacional: no usa reloj ni reset. El acarreo final no sale por ningún pin.
+
+Proyecto original: Ripple Carry Adder 8 bit de Jason Kaufmann (Tiny Tapeout 07), replicado para el IEEE Open Silicon Bootcamp 2026.
 
 ## How to test
 
-Explain how to use your project
+Pon un número de 8 bits en ui_in (A) y otro en uio_in (B). En uo_out debe aparecer A + B. Por ejemplo, A = 20 y B = 30 dan 50. Si la suma pasa de 255, solo salen los 8 bits bajos.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+Ninguno.
